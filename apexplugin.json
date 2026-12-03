@@ -1,12 +1,11 @@
 {
   "name": "Barcode Scanner",
-  "version": "1.0",
+  "version": "1.1",
   "description": "<p>A text field with a Scan button that reads QR codes and barcodes with the device camera.</p><p>Formats: QR Code, EAN-13, EAN-8, UPC-A, UPC-E, Code 128, Code 39, Code 93, Codabar, ITF, Data Matrix, PDF417 and Aztec, read with ZXing in WebAssembly, so it works in every current browser, not only those with a built-in barcode reader. Scanner: live camera view with a viewfinder, the code outlined when found, beep and vibration, flashlight, switch camera, and Scan an Image for photos or devices without a camera. Close after one code, or Keep Scanning for stock counts. Field: users can still type or paste the code, and all usual item settings apply (Value Required, placeholder, read only). The camera needs HTTPS (or localhost) and the user's permission.</p><p>Live demo: sign in as demo with the password Demo.</p><p>Requires Oracle APEX 26.2 or later.</p>",
   "keywords": [
     "oracle",
     "apex",
     "plugin",
-    "techrevx",
     "barcode",
     "qr code",
     "scanner",
@@ -22,9 +21,9 @@
   },
   "license": "MIT",
   "author": {
-    "name": "TechRevX",
+    "name": "Aamir Sohail",
     "email": "aamir_sohail@live.com",
-    "url": "https://www.techrevx.com"
+    "url": "https://github.com/aamirkhanz"
   },
   "repository": {
     "type": "git",

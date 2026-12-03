@@ -1,4 +1,4 @@
--- Barcode Scanner item plug-in (TechRevX, www.techrevx.com)
+-- Barcode Scanner item plug-in (Aamir Sohail)
 -- render: a text field (users can also type the code) and a Scan button; techrevx.barcodeScanner.init
 --         (barcode-scanner.js) opens the camera in a dialog and reads codes with barcode-detector / ZXing (MIT).
 

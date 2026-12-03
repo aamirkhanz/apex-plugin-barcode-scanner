@@ -1,5 +1,5 @@
 /*
- * Barcode Scanner item plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * Barcode Scanner item plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.barcodeScanner.init( itemName, options, initFn ) is called by the render procedure. The item is a normal
  * text field (#<itemName>) with a Scan button (#<itemName>_scan) that opens a camera dialog. Codes are read with
